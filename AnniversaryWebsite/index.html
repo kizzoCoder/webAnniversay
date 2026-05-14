@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary 🌻</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #fff7c2, #ffd54f);
+      overflow-x: hidden;
+      min-height: 100vh;
+      color: #5d4037;
+    }
+
+    .sunflower {
+      position: fixed;
+      font-size: 2rem;
+      animation: float 10s linear infinite;
+      opacity: 0.8;
+      z-index: 0;
+    }
+
+    @keyframes float {
+      from {
+        transform: translateY(100vh) rotate(0deg);
+      }
+      to {
+        transform: translateY(-120vh) rotate(360deg);
+      }
+    }
+
+    .container {
+      position: relative;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 20px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(10px);
+      border-radius: 30px;
+      padding: 30px;
+      max-width: 900px;
+      width: 100%;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      border: 4px solid #fbc02d;
+      animation: fadeIn 1.5s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 3rem;
+      color: #f57f17;
+      margin-bottom: 10px;
+    }
+
+    .subtitle {
+      text-align: center;
+      font-style: italic;
+      margin-bottom: 30px;
+      font-size: 1.2rem;
+    }
+
+    .photo-container {
+      display: flex;
+      justify-content: center;
+      margin-bottom: 30px;
+      position: relative;
+    }
+
+    .photo-container img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 25px;
+      border: 8px solid white;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      transition: transform 0.4s ease;
+      cursor: pointer;
+    }
+
+    .photo-container img:hover {
+      transform: scale(1.03);
+    }
+
+    .letter {
+      background: #fff8e1;
+      padding: 30px;
+      border-radius: 25px;
+      line-height: 2;
+      font-size: 1.1rem;
+      border: 2px solid #fbc02d;
+      position: relative;
+    }
+
+    .letter h2 {
+      text-align: center;
+      color: #f57f17;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .signature {
+      text-align: right;
+      margin-top: 25px;
+      font-weight: bold;
+      color: #f57f17;
+      font-size: 1.4rem;
+    }
+
+    .buttons {
+      margin-top: 25px;
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      padding: 12px 22px;
+      border: none;
+      border-radius: 30px;
+      background: #fbc02d;
+      color: #5d4037;
+      font-size: 1rem;
+      cursor: pointer;
+      transition: 0.3s ease;
+      font-weight: bold;
+    }
+
+    button:hover {
+      background: #f57f17;
+      color: white;
+      transform: translateY(-3px);
+    }
+
+    .hidden-message {
+      display: none;
+      margin-top: 20px;
+      text-align: center;
+      font-size: 1.2rem;
+      color: #d84315;
+      animation: fadeIn 1s ease;
+    }
+
+    .footer {
+      margin-top: 30px;
+      text-align: center;
+      font-size: 2rem;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%,100% {
+        transform: scale(1);
+      }
+      50% {
+        transform: scale(1.1);
+      }
+    }
+
+    @media(max-width: 768px) {
+      h1 {
+        font-size: 2.2rem;
+      }
+
+      .card {
+        padding: 20px;
+      }
+
+      .letter {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <script>
+    for (let i = 0; i < 25; i++) {
+      const flower = document.createElement('div');
+      flower.className = 'sunflower';
+      flower.innerHTML = '🌻';
+      flower.style.left = Math.random() * 100 + 'vw';
+      flower.style.animationDuration = (5 + Math.random() * 10) + 's';
+      flower.style.fontSize = (20 + Math.random() * 30) + 'px';
+      document.body.appendChild(flower);
+    }
+  </script>
+
+  <div class="container">
+    <div class="card">
+      <h1>Happy Anniversary love ❤️</h1>
+      <p class="subtitle">"A year from now I hope it's still you!"</p>
+
+      <div class="photo-container">
+        <img id="ourPhoto" src="KAPI_SF2512200937496491830.JPG" alt="Our Photo">
+      </div>
+
+      <div class="letter">
+        <h2>A Letter For You🌻</h2>
+
+        <p>
+          Happy Anniversary, my love.
+        </p>
+
+        <br>
+
+        <p>
+          I'ts been a year already, Thank you for always being there even things are messy,
+        </p>
+
+        <br>
+
+        <p>
+          Thank you for being my safe place, my comfort, and the person who always makes me smile even on difficult days. Being with you made me realize that love isn't just about having fun but not giving up as well.
+        </p>
+
+        <br>
+
+        <p>
+          I hope this is only the beginning of many more anniversaries together more laughs, more memories, more dreams, and more love.
+        </p>
+
+        <br>
+
+        <p>
+          No matter where life takes us, I’ll always choose you.
+        </p>
+
+        <div class="signature">
+          I Love you Always 💛
+        </div>
+
+        <div class="buttons">
+          <button onclick="showMessage()">Click Me 🌻</button>
+          <button onclick="playMusic()">Play Music 🎵</button>
+          <button onclick="changeBackground()">Change Theme ✨</button>
+        </div>
+
+        <div class="hidden-message" id="hiddenMessage">
+          You are the best thing that ever happened to me 💛🌻
+        </div>
+      </div>
+
+      <div class="footer">
+        🌻 💛 🌻
+      </div>
+    </div>
+  </div>
+
+  <audio id="bgMusic">
+    <source src="https://www.bensound.com/bensound-music/bensound-love.mp3" type="audio/mp3">
+  </audio>
+
+  <script>
+    function showMessage() {
+      const message = document.getElementById('hiddenMessage');
+      message.style.display = 'block';
+    }
+
+    function playMusic() {
+      const music = document.getElementById('bgMusic');
+      music.play();
+    }
+
+    let changed = false;
+
+    function changeBackground() {
+      if (!changed) {
+        document.body.style.background = 'linear-gradient(to bottom, #ffecd2, #fcb69f)';
+        changed = true;
+      } else {
+        document.body.style.background = 'linear-gradient(to bottom, #fff7c2, #ffd54f)';
+        changed = false;
+      }
+    }
+
+    const photo = document.getElementById('ourPhoto');
+
+    photo.addEventListener('click', () => {
+      photo.style.transform = 'scale(1.08) rotate(2deg)';
+
+      setTimeout(() => {
+        photo.style.transform = 'scale(1) rotate(0deg)';
+      }, 500);
+    });
+  </script>
+
+</body>
+</html>
